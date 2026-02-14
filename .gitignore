@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local caches
+.cache/
+.huggingface/
+.hf_cache/
+
+# OCR runtime outputs
+ocr_output*/
+ocr_mem_profile/
+*_md/
+*_txt/
+**/rendered_pages/
+**/page_runs/
+*.log
+
+# Local downloaded/project-reference artifacts
+DeepSeek-OCR-2/
+deepseek-ai_DeepSeek-OCR-2*
+
+# Large local input/output docs
+*.pdf
